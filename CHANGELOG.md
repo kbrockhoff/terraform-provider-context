@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/kbrockhoff/terraform-provider-context/compare/v0.3.0...v0.3.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* correct cron expression ([d0f35bd](https://github.com/kbrockhoff/terraform-provider-context/commit/d0f35bd0025f68f1dfc5d7b295ee151c63a3b2b7))
+* correct cron expression ([b0f7eca](https://github.com/kbrockhoff/terraform-provider-context/commit/b0f7eca32130c932a97cbce8602b3a6a6873c29a))
+
 ## [0.3.0](https://github.com/kbrockhoff/terraform-provider-context/compare/v0.2.0...v0.3.0) (2026-11-25)
 
 
